@@ -1,0 +1,21 @@
+# Rust / Cargo - Generated output
+/target/
+**/*.rs.bk
+
+# Environment files
+.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Rust tooling artifacts
+# Cargo.lock is committed for binary/application projects (reproducible builds)
